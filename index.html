@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mega Ratu Hartati</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+   <script>
+        tailwind.config = {
+            theme: {
+
+                screens: {
+                    sm: '300px',
+                    md: '768px',
+                    lg: '1024px',
+                    xl: '1280px',
+                },
+
+                extend: {
+                    fontFamily :{
+                        roboto : ['Roboto', 'sans-serif']
+                    },
+                    colors: {
+                        clifford: '#da373d',
+                    },
+
+                    animation: {
+                        slowBounce: 'bounce2 3s infinite',
+                    },
+
+                    keyframes: {
+                        bounce2: {
+                            '0%, 100%': {
+                                transform: 'translateY(-10%)',
+                                animationTimingFunction: 'cubic-bezier(0.8, 0, 1, 1)',
+                            },
+                            '50%': {
+                                transform: 'translateY(0)',
+                                animationTimingFunction: 'cubic-bezier(0, 0, 0.2, 1)',
+                            },
+                        },
+                    }
+
+                }
+            }
+        }
+    </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- aos -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+</head>
+<body class="font-sans bg-white text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-10 py-5 bg-white shadow-sm">
+    <div class="flex items-center space-x-2">
+      <div class="bg-yellow-400 text-white font-bold text-xl w-10 h-10 flex items-center justify-center rounded-full">M</div>
+      <span class="font-bold text-lg">Mega</span>
+    </div>
+    <ul class="hidden md:flex space-x-8 text-sm font-medium">
+      <li><a href="#" class="text-yellow-500">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Portofolio</a></li>
+    </ul>
+    <button class="bg-green-900 text-white px-5 py-2 rounded-full hover:bg-green-800">Contact Me</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col-reverse lg:flex-row items-center justify-between px-10 lg:px-20 pt-10 pb-40">
+
+    <div data-aos="fade-right"
+             data-aos-duration="1000"
+             data-aos-delay="400" class="lg:w-1/2 space-y-5">
+      <div class="flex items-center space-x-2">
+        <h2 class="text-yellow-500 font-semibold text-2xl italic">Hai</h2>
+      </div>
+      <h1 class="text-4xl lg:text-5xl font-bold">
+        saya <span class="text-yellow-500 italic " id="typing"></span>,<br>
+      </h1>
+      <h1 class="text-4xl lg:text-5xl font-bold"> Seorang UI/UX Designer .</h1>
+      <p class="text-gray-600 leading-relaxed">
+        Saya merancang tampilan website dan aplikasi yang simpel,
+    menarik, dan mudah digunakan oleh pengguna.
+      </p>
+      <div class="flex space-x-4">
+        <button class="bg-green-900 text-white px-6 py-3 rounded-full hover:bg-green-800">View My Portfolio</button>
+        <button class="border border-green-900 text-green-900 px-6 py-3 rounded-full hover:bg-green-900 hover:text-white transition">Hire Me</button>
+      </div>
+    </div>
+
+    <div data-aos="fade-left"
+             data-aos-duration="2000"
+             data-aos-delay="1000" class="relative lg:w-1/2 flex justify-center">
+      <div class="absolute bg-yellow-400 rounded-full w-72 h-72 -z-10 top-10"></div>
+      <img src="./asset/mainBG.png" alt="Profile" class="rounded-2xl z-10 max-h-[400px]">
+      <span class="absolute bottom-6 right-10 bg-green-900 text-white text-xs px-3 py-1 rounded-full">UI/UX Designer</span>
+      <span class="absolute bottom-16 left-10 bg-white border text-green-900 text-xs px-3 py-1 rounded-full shadow">Web / App Designer</span>
+    </div>
+  </section>
+
+  <!-- Categories Bar -->
+  <div class="bg-yellow-400 flex justify-center space-x-10 py-4 text-green-900 font-semibold">
+    <span>UI/UX Design</span>
+    <span>App Design</span>
+    <span>Website Design</span>
+  </div>
+
+  <!-- Services -->
+  <section class="px-10 lg:px-20 pt-16 pb-36 min-h-[620px]">
+    <div class="flex justify-between items-center mb-10">
+      <div>
+        <span class="text-yellow-500 text-sm font-medium">Services</span>
+        <h2 class="text-3xl font-bold mt-2">Layanan yang Saya Berikan</h2>
+      </div>
+      <button class="bg-green-900 text-white px-5 py-2 rounded-full hover:bg-green-800">View All Services</button>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div data-aos="fade-right"
+             data-aos-duration="1000"
+             data-aos-delay="500" class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-lg transition flex flex-col gap-1">
+
+        <div class="flex justify-center">
+          <img src="./asset/image/figma.png" class="max-w-[200px]" alt="phone">
+        </div>
+        <div class="">
+          <div class="text-2xl font-bold mb-3 text-center">UI/UX Design</div>
+            <p class="text-gray-600 mb-4 font-medium text-center">Membuat desain antarmuka yang sederhana dan fokus pada kenyamanan
+          pengguna berdasarkan kebutuhan dan alur pengguna.
+          </p>
+        </div>
+        
+      </div>
+
+      <div data-aos="fade-down"
+             data-aos-duration="1000"
+             data-aos-delay="1000" class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-lg transition flex flex-col gap-1">
+        <div class="flex justify-center">
+          <img src="./asset/image/iphone.png" class="max-w-[200px]" alt="phone">
+        </div>
+        <div class="">
+          <div class="text-2xl font-bold mb-3 text-center">Application Design</div>
+          <p class="text-gray-600 mb-4 font-medium text-center">  Mendesain tampilan aplikasi mobile dengan pendekatan clean design dan user-friendly.</p>
+        </div>
+        
+      </div>
+
+      <div data-aos="fade-left"
+             data-aos-duration="1000"
+             data-aos-delay="1500" class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-lg transition flex flex-col gap-1">
+        <div class="">
+          <div class="flex justify-center">
+            <img src="./asset/image/computer.png" class="max-w-[200px]" alt="phone">
+        </div>
+          <div class="text-2xl font-bold mb-3 text-center">Website Design</div>
+          <p class="text-gray-600 mb-4 font-medium text-center">Merancang website modern yang responsif dan mudah dipahami oleh berbagai jenis pengguna.</p>
+        </div>
+        
+      </div>
+      <!-- <div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="text-2xl font-bold mb-3">Website Design</div>
+        <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <a href="#" class="text-yellow-500 font-semibold">Learn more →</a>
+      </div> -->
+    </div>
+  </section>
+
+  <div class="bg-yellow-400 flex justify-center space-x-10 py-4 text-green-900 font-semibold">
+    <span>About</span>
+  </div>
+
+  <!-- about -->
+
+  <section class="w-screen py-20 px-5 max-w-[1530px] flex justify-between border  min-h-[400px]">
+
+    <div class="px-10 bg-gray-50 py-5 rounded-lg border max-w-[50%]" data-aos="fade-down"
+             data-aos-duration="1000"
+             data-aos-delay="100">
+      <h2 class="font-medium text-6xl bold mb-8">About Me</h2>
+      <div class="">
+        <p class="text-xl font-medium leading-8 text-gray-500 ">Saya adalah seorang Junior UI/UX Designer yang sedang mengembangkan
+            kemampuan di bidang desain digital. Saya terbiasa menggunakan tools
+            seperti Figma untuk membuat wireframe, prototype, dan desain visual.
+           
+        </p>
+      </div>
+    </div>
+
+   <div class="min-w-[50%] border flex justify-center" data-aos="fade-up"
+             data-aos-duration="1000"
+             data-aos-delay="500">
+       <div class="relative lg:w-1/2 flex justify-center">
+          <div class="absolute bg-yellow-400 rounded-full w-72 h-72 -z-10 top-10"></div>
+          <img src="./asset/mainBG.png" alt="Profile" class="rounded-2xl z-10 max-h-[400px]">
+          <span class="absolute bottom-6 z-20 right-10 bg-green-900 text-white text-xs px-3 py-1 rounded-full">UI/UX Designer</span>
+          <span class="absolute top-24 z-20 left-3 bg-white border text-green-900 text-xs px-3 py-1 rounded-full shadow">Web / App Designer</span>
+      </div>
+   </div> 
+   
+  </section>
+
+  <div class="flex w-full min-h-[200px] px-10 justify-between">
+    <div>
+      <p class="font-medium text-gray-500 text-4xl">Get in touch</p>
+    </div>
+    <div class="flex gap-5">
+      <div class="flex">
+        <a href="" class="w-40 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-2 hover:shadow-lg transition">
+          <img src="./asset/image/wa.png" alt="" class="h-14 w-14">
+          <p class="my-auto font-semibold text-white ">Click|Here</p>
+        </a>
+      </div>
+      <div class="flex  ">
+        <a href="" class="w-40 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-4 hover:shadow-lg transition">
+          <img src="./asset/image/instagram.png" alt="" class="h-11 w-11">
+          <p class="my-auto font-semibold text-white  ">Click|Here</p>
+        </a>
+      </div>
+      <div class="flex">
+        <a href="" class="w-40 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-4 hover:shadow-lg transition">
+          <img src="./asset/image/linkrdin.png" alt="" class="h-11 w-11">
+          <p class="my-auto font-semibold text-white ">Click|Here</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+   <div class="bg-yellow-400 flex justify-center space-x-10 py-4 text-green-900 font-semibold">
+    <span>Portofolio</span>
+  </div>
+
+  <!-- porto -->
+  <section class="w-screen py-20 px-5  flex justify-center gap-10 items-center min-h-[400px]">
+
+    <div class="min-w-[420px] min-h-[600px] border bg-gray-100 hover:shadow-xl hover:translate-y-4 transition-all rounded-xl" >
+        <div class="relative border h-[300px] w-full max-w-md mx-auto">
+      <!-- Wrapper -->
+      <div id="carousel" class="overflow-hidden rounded-xl">
+        <div class="carousel-slide flex transition-transform duration-500 rounded-xl">
+          <img src="./asset/image/figma.png" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+          <img src="./asset/image/wa.png" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+          <img src="./asset/image/linkrdin.png" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+        </div>
+      </div>
+
+      <!-- Prev Button -->
+      <button id="prevBtn"
+        class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+        ❮
+      </button>
+
+      <!-- Next Button -->
+      <button id="nextBtn"
+        class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+        ❯
+      </button>
+        </div>
+    </div>
+
+    <!-- card2 -->
+    <div class="min-w-[420px] min-h-[600px] border bg-gray-100 rounded-xl hover:shadow-xl hover:translate-y-4 transition-all" >
+        <div class="relative border h-[300px] w-full max-w-md mx-auto">
+      <!-- Wrapper -->
+      <div id="carousel2" class="overflow-hidden rounded-xl">
+        <div class="carousel-slide-2 flex transition-transform duration-500 rounded-xl">
+          <img src="./asset/image/figma.png" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+          <img src="./asset/image/wa.png" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+          <img src="./asset/image/linkrdin.png" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+        </div>
+      </div>
+
+      <!-- Prev Button -->
+      <button id="prevBtn2"
+        class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+        ❮
+      </button>
+
+      <!-- Next Button -->
+      <button id="nextBtn2"
+        class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+        ❯
+      </button>
+        </div>
+    </div>
+
+   <div class="">
+    
+   </div>
+  </section>
+
+
+  <!-- ini footer -->
+   <div id="contact" class="border-footer nav-foot-bg flex w-full sm:h-[160px] lg:h-[180px] md:h-[160px] bg-yellow-500 border-t border-[#00E6F6] py-3 overflow-x-hidden">
+
+        <div class="w-[4%] flex-col justify-end px-5">
+            <div class="icon-toggle linkedin hover:border-white hover:bg-black group lg:w-[40px] lg:h-[40px] md:w-[35px] md:h-[35px] sm:w-[30px] sm:h-[30px] rounded-full border-2 border-white mr-4 cursor-pointer mb-2">
+                <i class="icon-toggle fa-brands group-hover:text-white sm:ml-[6px] sm:mt-[4px] fa-linkedin-in text-white lg:ml-[10px] mt-[10px] md:ml-[8px] md:mt-[8px] lg:text-[18px]"></i>
+            </div>
+            <div class="icon-toggle instagram hover:border-white hover:bg-black group lg:w-[40px] lg:h-[40px] md:w-[35px] md:h-[35px] sm:w-[30px] sm:h-[30px] rounded-full border-2 border-white mr-4 cursor-pointer mb-2">
+                <i class="icon-toggle fa-brands sm:ml-[6px] group-hover:text-white fa-instagram text-white lg:ml-[10px] lg:mt-[10px] md:ml-[8px] md:mt-[8px] lg:text-[18px]"></i>
+            </div>
+            <div class="icon-toggle whatapp hover:border-white hover:bg-black group lg:w-[40px] lg:h-[40px] md:w-[35px] md:h-[35px] sm:w-[30px] sm:h-[30px] rounded-full border-2 border-white cursor-pointer">
+                <i class="icon-toggle fa-brands sm:ml-[6px] group-hover:text-white fa-whatsapp text-white lg:ml-[10px] md:ml-[8px] md:mt-[8px] lg:mt-[10px] lg:text-[18px]"></i>
+            </div>
+        </div>
+
+        <div class="lg:w-[40%] md:w-[30%] sm:w-[40%] flex-col justify-end px-5">
+            <p class="text-black foot-item lg:text-[20px] md:text-[18px] font-semi-bold sm:text-[11px] lg:mt-0 md:mt-0 sm:mt-2">Mega Ratu Hartati</p>
+            <p class="text-black foot-item lg:text-[20px] md:text-[18px] font-semi-bold sm:text-[11px] lg:mt-5 md:mt-5 sm:mt-5">itss.megaaa</p>
+            <p class="text-black foot-item lg:text-[20px] md:text-[18px] font-semi-bold sm:text-[11px] lg:mt-5 md:mt-5 sm:mt-5">+62 815-4232-1957</p>
+        </div>
+
+        <div class="lg:w-[34%] md:w-[39%] sm:w-[40%] my-auto">
+            <p class="text-black foot-item lg:text-[18px] md:text-[18px] sm:text-[11px] font-semi-bold">Copyright &#169; <span id="year">2024</span> Mega Ratu Hartati</p>
+           
+            
+        </div>
+
+        <div class="w-20%">
+            <p class="text-black foot-item lg:text-[20px] md:text-[18px] sm:text-[11px] font-bold">Mega Ratu Hartati</p>
+            <i class="icon-toggle fa-solid fa-location-dot text-black mt-6"></i><span class="text-black foot-item lg:text-[20px] md:text-[18px] sm:text-[11px] ml-3">Telaga Bestari, Indonesian</span>
+            <p class="text-black foot-item lg:text-[20px]  md:text-[18px] sm:text-[11px] font-thin mt-5">Mu3@gmail.com</p>
+        </div>
+        
+
+    </div>
+
+  <script>
+
+    const roles = ["Mega Ratu Hartati"]
+
+    let currentRole = 0
+    let charIndex = 0;
+    const typingSpeed = 100;
+    const delayBetweenRoles = 1500;
+
+    function typeEffect() {
+      const typingContainer = document.getElementById("typing");
+    
+      if (charIndex === roles[currentRole].length) {
+        setTimeout(() => {
+          charIndex = 0;
+          currentRole = (currentRole + 1) % roles.length;
+          typingContainer.textContent = "";
+          typeEffect();
+        }, delayBetweenRoles);
+        return;
+      }
+
+
+      typingContainer.textContent += roles[currentRole][charIndex];
+      charIndex++;
+
+      setTimeout(typeEffect, typingSpeed);
+
+    }
+
+    typeEffect()
+
+
+
+    const carousel = document.querySelector('.carousel-slide');
+    const slides = document.querySelectorAll('.carousel-slide img');
+    
+    let index = 0;
+    
+    function updateCarousel() {
+      carousel.style.transform = `translateX(-${index * 100}%)`;
+    }
+    
+    document.getElementById('nextBtn').addEventListener('click', () => {
+      index = (index + 1) % slides.length;
+      updateCarousel();
+    });
+    
+    document.getElementById('prevBtn').addEventListener('click', () => {
+      index = (index - 1 + slides.length) % slides.length;
+      updateCarousel();
+    });
+    
+    const carousel2 = document.querySelector('.carousel-slide-2');
+    const slides2 = document.querySelectorAll('.carousel-slide img');
+    let index2 = 0;
+
+    function updateCarousel2() {
+      carousel2.style.transform = `translateX(-${index2 * 100}%)`;
+    }
+
+    document.getElementById('nextBtn2').addEventListener('click', () => {
+      index2 = (index2 + 1) % slides2.length;
+      updateCarousel2();
+    });
+
+    document.getElementById('prevBtn2').addEventListener('click', () => {
+      index2 = (index2 - 1 + slides2.length) % slides2.length;
+      updateCarousel2();
+    });
+
+  </script>
+
+   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
