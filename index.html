@@ -53,7 +53,7 @@
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
 </head>
-<body class="font-sans bg-white text-gray-900">
+<body class="font-sans bg-white sm:overflow-x-hidden text-gray-900">
 
   <!-- Navbar -->
   <nav class="flex justify-between items-center px-10 py-5 bg-white shadow-sm">
@@ -63,11 +63,11 @@
     </div>
     <ul class="hidden md:flex space-x-8 text-sm font-medium">
       <li><a href="#" class="text-yellow-500">Home</a></li>
-      <li><a href="#">Services</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Portofolio</a></li>
+      <li><a href="#service">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#porto">Portofolio</a></li>
     </ul>
-    <button class="bg-green-900 text-white px-5 py-2 rounded-full hover:bg-green-800">Contact Me</button>
+    <a class="bg-green-900 text-white px-5 py-2 rounded-full hover:bg-green-800" href="#about">Contact Me</a>
   </nav>
 
   <!-- Hero Section -->
@@ -88,7 +88,7 @@
     menarik, dan mudah digunakan oleh pengguna.
       </p>
       <div class="flex space-x-4">
-        <button class="bg-green-900 text-white px-6 py-3 rounded-full hover:bg-green-800">View My Portfolio</button>
+        <a href="#porto" class="bg-green-900 text-white px-6 py-3 rounded-full hover:bg-green-800">View My Portfolio</a>
         <button class="border border-green-900 text-green-900 px-6 py-3 rounded-full hover:bg-green-900 hover:text-white transition">Hire Me</button>
       </div>
     </div>
@@ -111,7 +111,7 @@
   </div>
 
   <!-- Services -->
-  <section class="px-10 lg:px-20 pt-16 pb-36 min-h-[620px]">
+  <section id="service" class="px-10 lg:px-20 pt-16 pb-36 min-h-[620px]">
     <div class="flex justify-between items-center mb-10">
       <div>
         <span class="text-yellow-500 text-sm font-medium">Services</span>
@@ -177,9 +177,9 @@
 
   <!-- about -->
 
-  <section class="w-screen py-20 px-5 max-w-[1530px] flex justify-between border  min-h-[400px]">
+  <section id="about" class="w-screen py-20 px-5 max-w-[1530px] flex sm:flex-col lg:flex-row md:flex-row lg:justify-between border  min-h-[400px]">
 
-    <div class="px-10 bg-gray-50 py-5 rounded-lg border max-w-[50%]" data-aos="fade-down"
+    <div class="px-10 bg-gray-50 py-5 rounded-lg border lg:max-w-[50%]" data-aos="fade-down"
              data-aos-duration="1000"
              data-aos-delay="100">
       <h2 class="font-medium text-6xl bold mb-8">About Me</h2>
@@ -205,29 +205,34 @@
    
   </section>
 
-  <div class="flex w-full min-h-[200px] px-10 justify-between">
+  <div class="flex w-full min-h-[200px] sm:px-1 lg:px-10 lg:flex-row sm:flex-col lg:justify-between">
     <div>
       <p class="font-medium text-gray-500 text-4xl">Get in touch</p>
     </div>
-    <div class="flex gap-5">
+
+    <div class="flex lg:gap-5 sm:justify-between lg:justify-start sm:gap-3">
+
       <div class="flex">
-        <a href="" class="w-40 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-2 hover:shadow-lg transition">
-          <img src="./asset/image/wa.png" alt="" class="h-14 w-14">
+        <a href="" class="lg:w-40 sm:w-32 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-2 hover:shadow-lg transition">
+          <img src="./asset/image/wa.png" alt="" class="lg:h-14 lg:w-14 sm:h-11 sm:w-11">
           <p class="my-auto font-semibold text-white ">Click|Here</p>
         </a>
       </div>
+
       <div class="flex  ">
-        <a href="" class="w-40 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-4 hover:shadow-lg transition">
-          <img src="./asset/image/instagram.png" alt="" class="h-11 w-11">
+        <a href="" class="lg:w-40 sm:w-32 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center lg:gap-4 sm:gap-1 hover:shadow-lg transition">
+          <img src="./asset/image/instagram.png" alt="" class="lg:h-11 lg:w-11 sm:h-10 sm:w-10">
           <p class="my-auto font-semibold text-white  ">Click|Here</p>
         </a>
       </div>
+
       <div class="flex">
-        <a href="" class="w-40 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-4 hover:shadow-lg transition">
-          <img src="./asset/image/linkrdin.png" alt="" class="h-11 w-11">
+        <a href="" class="lg:w-40 sm:w-32 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center lg:gap-4 sm:gap-1 hover:shadow-lg transition">
+          <img src="./asset/image/linkrdin.png" alt="" class="lg:h-11 lg:w-11 sm:h-10 sm:w-10">
           <p class="my-auto font-semibold text-white ">Click|Here</p>
         </a>
       </div>
+
     </div>
   </div>
 
@@ -236,9 +241,9 @@
   </div>
 
   <!-- porto -->
-  <section class="w-screen py-20 px-5  flex justify-center gap-10 items-center min-h-[400px]">
+  <section id="porto" class="w-screen py-20 px-5 sm:justify-center  flex lg:flex-row sm:flex-col md:flex-row lg:justify-center gap-10 items-center min-h-[400px]">
 
-    <div class="min-w-[420px] min-h-[600px] border bg-gray-100 hover:shadow-xl hover:translate-y-4 transition-all rounded-xl" >
+    <div class="min-w-[420px] min-h-[600px] sm:mx-auto lg:mx-0 border bg-gray-100 hover:shadow-xl hover:translate-y-4 transition-all rounded-xl" >
         <div class="relative border h-[300px] w-full max-w-md mx-auto">
       <!-- Wrapper -->
       <div id="carousel" class="overflow-hidden rounded-xl">
@@ -264,7 +269,7 @@
     </div>
 
     <!-- card2 -->
-    <div class="min-w-[420px] min-h-[600px] border bg-gray-100 rounded-xl hover:shadow-xl hover:translate-y-4 transition-all" >
+    <div class="min-w-[420px] min-h-[600px] sm:mx-auto lg:mx-0  border bg-gray-100 rounded-xl hover:shadow-xl hover:translate-y-4 transition-all" >
         <div class="relative border h-[300px] w-full max-w-md mx-auto">
       <!-- Wrapper -->
       <div id="carousel2" class="overflow-hidden rounded-xl">
