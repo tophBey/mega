@@ -77,7 +77,7 @@
              data-aos-duration="1000"
              data-aos-delay="400" class="lg:w-1/2 space-y-5">
       <div class="flex items-center space-x-2">
-        <h2 class="text-yellow-500 font-semibold text-2xl italic">Hai</h2>
+        <h2 class="text-yellow-500 font-semibold text-4xl sm:mt-4 lg:mt-0  italic">HI</h2>
       </div>
       <h1 class="md:text-4xl sm:text-2xl lg:text-5xl font-bold">
         saya <span class="text-yellow-500 italic " id="typing"></span>,<br>
@@ -98,8 +98,8 @@
              data-aos-delay="1000" class="relative lg:w-1/2 flex justify-center">
       <div class="absolute bg-yellow-400 rounded-full w-72 h-72 -z-10 top-10"></div>
       <img src="./asset/mainBG.png" alt="Profile" class="rounded-2xl z-10 max-h-[400px]">
-      <span class="absolute bottom-6 z-20 right-10 bg-green-900 text-white text-xs px-3 py-1 rounded-full">UI/UX Designer</span>
-      <span class="absolute bottom-16 z-20 left-10 bg-white border text-green-900 text-xs px-3 py-1 rounded-full shadow">Web / App Designer</span>
+      <span class="absolute sm:bottom-36 lg:bottom-10 z-20 lg:right-10 sm:right-4 bg-green-900 text-white text-xs px-3 py-1 rounded-full">UI/UX Designer</span>
+      <span class="absolute sm:bottom-72 lg:bottom-16 z-20 sm:left-3 lg:left-10 bg-white border text-green-900 text-xs px-3 py-1 rounded-full shadow">Web / App Designer</span>
     </div>
   </section>
 
@@ -117,7 +117,6 @@
         <span class="text-yellow-500 text-sm font-medium">Services</span>
         <h2 class="text-3xl font-bold mt-2">Layanan yang Saya Berikan</h2>
       </div>
-      <button class="bg-green-900 text-white px-5 py-2 rounded-full hover:bg-green-800">View All Services</button>
     </div>
 
     <div class="grid md:grid-cols-3 gap-8">
@@ -213,14 +212,14 @@
     <div class="flex lg:gap-5 sm:justify-between lg:justify-start sm:gap-3">
 
       <div class="flex">
-        <a href="" class="lg:w-40 sm:w-32 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-2 hover:shadow-lg transition">
+        <button id="whatsApp" class="lg:w-40 sm:w-32 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center gap-2 hover:shadow-lg transition">
           <img src="./asset/image/wa.png" alt="" class="lg:h-14 lg:w-14 sm:h-11 sm:w-11">
           <p class="my-auto font-semibold text-white ">Whatapp</p>
-        </a>
+        </button>
       </div>
 
       <div class="flex  ">
-        <a href="" class="lg:w-40 sm:w-32 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center lg:gap-4 sm:gap-1 hover:shadow-lg transition">
+        <a href="https://www.instagram.com/itss.megaaa" target="_blank" class="lg:w-40 sm:w-32 flex bg-yellow-300 hover:bg-yellow-400 rounded-lg h-14 justify-center items-center lg:gap-4 sm:gap-1 hover:shadow-lg transition">
           <img src="./asset/image/instagram.png" alt="" class="lg:h-11 lg:w-11 sm:h-10 sm:w-10">
           <p class="my-auto font-semibold text-white  ">Instagram</p>
         </a>
@@ -243,54 +242,67 @@
   <!-- porto -->
   <section id="porto" class="lg:w-screen sm:w-full py-20 sm:px-3 lg:px-5 sm:justify-center  flex lg:flex-row sm:flex-col sm:items-center border md:flex-row lg:justify-center gap-10 lg:items-center min-h-[400px]">
 
-    <div class="lg:min-w-[420px] md:min-w-[420px] min-h-[600px] sm:mx-auto lg:mx-0 border bg-gray-100 hover:shadow-xl hover:translate-y-4 transition-all rounded-xl" >
+    <div class="lg:min-w-[420px] lg:max-w-[420px] overflow-hidden md:min-w-[420px] min-h-[600px] max-h-[600px] sm:mx-auto lg:mx-0 border bg-gray-100 hover:shadow-xl hover:translate-y-4 transition-all rounded-xl" >
         <div class="relative border h-[300px] w-full max-w-md mx-auto">
-      <!-- Wrapper -->
-      <div id="carousel" class="overflow-hidden rounded-xl">
-        <div class="carousel-slide flex transition-transform duration-500 rounded-xl">
-          <img src="./asset/image/bappeda/bp2.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
-          <img src="./asset/image/bappeda/bp1.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
-          <img src="./asset/image/bappeda/bp2.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+            <!-- Wrapper -->
+            <div id="carousel" class="overflow-hidden rounded-xl">
+              <div class="carousel-slide flex transition-transform duration-500 rounded-xl">
+                <img src="./asset/image/bappeda/bp2.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+                <img src="./asset/image/bappeda/bp1.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+                <img src="./asset/image/bappeda/bp2.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+              </div>
+            </div>
+
+            <!-- Prev Button -->
+            <button id="prevBtn"
+              class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+              ❮
+            </button>
+
+            <!-- Next Button -->
+            <button id="nextBtn"
+              class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+              ❯
+            </button>
         </div>
-      </div>
 
-      <!-- Prev Button -->
-      <button id="prevBtn"
-        class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
-        ❮
-      </button>
-
-      <!-- Next Button -->
-      <button id="nextBtn"
-        class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
-        ❯
-      </button>
+        <div class="px-4 mt-3 py-2 overflow-y-scroll h-[200px]">
+          <h2 class="text-center font-bold  text-xl">Kerja Pintar</h2>
+           <p class="font-medium text-gray-500 leading-6 text-justify"> Merancang prototype website Kerja Pintar dengan menggunakan figma, mulai dari analisis kebutuhan pengguna, penyusunan user flow, hingga pembuatan wireframe dan high-fidelity design di Figma. Mengembangkan struktur halaman yang informa4f seper4 login, register dashboard, performa, tugasku, Kalender, dan pengaturan. Desain difokuskan pada tampilan yang profesional, navigasi yang intui4f, serta pengalaman pengguna yang nyaman untuk
+            memudahkan melakukan tugas, performa kinerja.</p>
         </div>
     </div>
 
     <!-- card2 -->
-    <div class="lg:min-w-[420px] md:min-w-[420px] min-h-[600px] sm:mx-auto lg:mx-0  border bg-gray-100 rounded-xl hover:shadow-xl hover:translate-y-4 transition-all" >
-        <div class="relative border h-[300px] w-full max-w-md mx-auto">
-      <!-- Wrapper -->
-      <div id="carousel2" class="overflow-hidden rounded-xl">
-        <div class="carousel-slide-2 flex transition-transform duration-500 rounded-xl">
-          <img src="./asset/image/ecommerce/e1.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
-          <img src="./asset/image/ecommerce/e2.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
-          <img src="./asset/image/ecommerce/e1.jpeg" class="w-full h-[300px] flex-shrink-0 rounded-xl">
+    <div class="lg:min-w-[420px] lg:max-w-[420px] md:min-w-[420px] overflow-hidden min-h-[600px] lg:py-2 sm:mx-auto lg:mx-0  border bg-gray-100 rounded-xl hover:shadow-xl hover:translate-y-4 transition-all" >
+
+        <div class="relative border h-[300px]  lg:w-[300px] max-w-md mx-auto">
+          <!-- Wrapper -->
+          <div id="carousel2" class="overflow-hidden rounded-xl">
+            <div class="carousel-slide-2 flex transition-transform duration-500 rounded-xl">
+              <img src="./asset/image/ecommerce/e1.jpeg" class="lg:w-[300px] sm:w-full lg:h-[400px] sm:h-[380px] flex-shrink-0 rounded-xl">
+              <img src="./asset/image/ecommerce/e2.jpeg" class="lg:w-[300px] sm:w-full lg:h-[400px] sm:h-[380px] flex-shrink-0 rounded-xl">
+              <img src="./asset/image/ecommerce/e1.jpeg" class="lg:w-[300px] sm:w-full lg:h-[400px] sm:h-[380px] flex-shrink-0 rounded-xl">
+            </div>
+          </div>
+
+          <!-- Prev Button -->
+          <button id="prevBtn2"
+            class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+            ❮
+          </button>
+
+          <!-- Next Button -->
+          <button id="nextBtn2"
+            class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
+            ❯
+          </button>
         </div>
-      </div>
 
-      <!-- Prev Button -->
-      <button id="prevBtn2"
-        class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
-        ❮
-      </button>
-
-      <!-- Next Button -->
-      <button id="nextBtn2"
-        class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-2 rounded-full hover:bg-black/70">
-        ❯
-      </button>
+        <div class="px-4 mt-28 py-2 overflow-y-scroll h-[130px]">
+          <h2 class="text-center font-bold  text-xl">Prototype Ecommercer</h2>
+           <p class="font-medium text-gray-500 leading-6 text-justify"> Merancang proto4pe aplikasi e-commerce mobile menggunakan Figma, mulai dari pembuatan user flow, wireframe low–high fidelity, pembuatan komponen dan design system, hingga menghasilkan interactive prototype yang responsif dan mudah digunakan. Proses perancangan dilakukan berdasarkan kebutuhan pengguna dan prinsip UI/UX untuk
+memas4kan pengalaman belanja yang intuitif, cepat, dan efisien..</p>
         </div>
     </div>
 
@@ -407,6 +419,17 @@
       updateCarousel2();
     });
 
+let whatsApp = document.getElementById('whatsApp');  
+ whatsApp.addEventListener("click", () => {
+
+  const phoneNumber = "6281542321957";
+        const message = encodeURIComponent("Halo, saya ingin menghubungi Anda melalui WhatsApp.");
+        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
+        
+        
+        window.open(whatsappUrl, "_blank");
+
+});
   </script>
 
    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
